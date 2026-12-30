@@ -1,6 +1,6 @@
 /**
  * Central Portfolio Data File
- * Exported from the built-in Portfolio Editor
+ * Saved automatically from the local Portfolio Editor
  */
 
 window.PORTFOLIO_DATA = {
@@ -232,6 +232,31 @@ window.PORTFOLIO_DATA = {
       "highlights": [
         "Built 4 end-to-end systems spanning TypeScript/React/Prisma RBAC portals, FastAPI semantic search pipelines, and Flask ML dashboards.",
         "Containerized services with Docker Compose, Nginx reverse proxies, automated API collections, and local-first inference fallbacks."
+      ]
+    },
+    {
+      "type": "Certification",
+      "title": "Introduction to AI & ML",
+      "organization": "Infosys Springboard",
+      "period": "April 6, 2025",
+      "image": "assets/certificates/infosys-intro-ai-ml.jpg",
+      "imageAlt": "Infosys Springboard Program Completion Certificate for Introduction to AI & ML awarded to Siddaray Bhajabalakar on April 6, 2025",
+      "credentialUrl": "https://verify.onwingspan.com",
+      "highlights": [
+        "Successfully completed the Introduction to AI & ML program completion certificate issued by Infosys Limited (Education, Training & Assessment).",
+        "Verifiable via QR code on the certificate at verify.onwingspan.com."
+      ]
+    },
+    {
+      "type": "Certification",
+      "title": "Gemini for Bharat Challenge",
+      "organization": "Sattva Human · Google for Education",
+      "period": "Participation",
+      "image": "assets/certificates/gemini-for-bharat.jpg",
+      "imageAlt": "Certificate of Participation for the Gemini for Bharat Challenge awarded to Siddaray Bhajabalakar by Sattva Human and Google for Education",
+      "credentialUrl": "https://www.sattvahuman.com",
+      "highlights": [
+        "Awarded Certificate of Participation for attending the Gemini for Bharat Challenge conducted by Sattva Human in collaboration with Google for Education."
       ]
     }
   ],

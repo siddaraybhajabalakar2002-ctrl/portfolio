@@ -1299,6 +1299,42 @@ a:hover {
   gap: 6px;
 }
 
+.timeline-cert-wrap {
+  margin-top: 16px;
+}
+
+.timeline-cert-thumb {
+  display: inline-block;
+  max-width: 340px;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.timeline-cert-thumb:hover {
+  transform: translateY(-2px);
+  border-color: var(--cyan);
+  box-shadow: var(--shadow-glow);
+}
+
+.timeline-cert-thumb img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.timeline-links {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
 /* ==========================================================================
    About
    ========================================================================== */

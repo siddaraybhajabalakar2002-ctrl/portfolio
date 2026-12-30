@@ -625,6 +625,47 @@
         li.appendChild(ul);
       }
 
+      var certImgSrc = safeUrl(entry.image);
+      var credHref = safeUrl(entry.credentialUrl);
+      if (certImgSrc) {
+        var certWrap = el("div", "timeline-cert-wrap");
+        var certLink = el("a", "timeline-cert-thumb");
+        certLink.href = certImgSrc;
+        certLink.target = "_blank";
+        certLink.rel = "noopener noreferrer";
+        certLink.setAttribute("aria-label", "View full certificate: " + (entry.title || "Certificate"));
+
+        var certImg = document.createElement("img");
+        certImg.src = certImgSrc;
+        certImg.alt = entry.imageAlt || (entry.title || "Certificate") + " preview";
+        certImg.loading = "lazy";
+        certImg.decoding = "async";
+        certLink.appendChild(certImg);
+        certWrap.appendChild(certLink);
+        li.appendChild(certWrap);
+      }
+
+      if (certImgSrc || credHref) {
+        var tLinks = el("div", "timeline-links");
+        if (certImgSrc) {
+          var viewA = el("a", "text-link");
+          viewA.href = certImgSrc;
+          viewA.target = "_blank";
+          viewA.rel = "noopener noreferrer";
+          viewA.innerHTML = "<span>View Certificate</span>" + ICONS.external;
+          tLinks.appendChild(viewA);
+        }
+        if (credHref) {
+          var verifyA = el("a", "text-link");
+          verifyA.href = credHref;
+          verifyA.target = "_blank";
+          verifyA.rel = "noopener noreferrer";
+          verifyA.innerHTML = "<span>Verify / Issuer</span>" + ICONS.external;
+          tLinks.appendChild(verifyA);
+        }
+        li.appendChild(tLinks);
+      }
+
       list.appendChild(li);
     });
   }
