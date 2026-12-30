@@ -2,6 +2,7 @@
   "use strict";
 
   var STORAGE_KEY = "portfolio-data-override";
+  var STORAGE_BASE_KEY = "portfolio-data-base";
   if (!window.PORTFOLIO_DATA) return;
 
   /* Owner-only edit mode: enabled ONLY on your own computer (localhost / 127.0.0.1 / file://) */
@@ -14,11 +15,19 @@
     host === "::1";
 
   /* Preserve original data.js snapshot for Reset */
-  window.PORTFOLIO_DEFAULT_DATA = JSON.parse(JSON.stringify(window.PORTFOLIO_DATA));
+  var defaultJson = JSON.stringify(window.PORTFOLIO_DATA);
+  window.PORTFOLIO_DEFAULT_DATA = JSON.parse(defaultJson);
 
   function loadSavedOverride() {
     if (!isLocalOwnerMode) return null;
     try {
+      var savedBase = localStorage.getItem(STORAGE_BASE_KEY);
+      /* If data.js on disk changed since the browser draft was saved, prefer fresh data.js */
+      if (savedBase !== defaultJson) {
+        localStorage.removeItem(STORAGE_KEY);
+        localStorage.setItem(STORAGE_BASE_KEY, defaultJson);
+        return null;
+      }
       var raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return null;
       var parsed = JSON.parse(raw);
@@ -29,9 +38,12 @@
     return null;
   }
 
-  var data = loadSavedOverride() || JSON.parse(JSON.stringify(window.PORTFOLIO_DEFAULT_DATA));
+  var data = loadSavedOverride() || JSON.parse(defaultJson);
   window.PORTFOLIO_DATA = data;
-  if (isLocalOwnerMode) window.PORTFOLIO_STORAGE_KEY = STORAGE_KEY;
+  if (isLocalOwnerMode) {
+    window.PORTFOLIO_STORAGE_KEY = STORAGE_KEY;
+    window.PORTFOLIO_STORAGE_BASE_KEY = STORAGE_BASE_KEY;
+  }
 
   var reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   var prefersReducedMotion = reducedMotionQuery.matches;
@@ -627,6 +639,9 @@
 
       var certImgSrc = safeUrl(entry.image);
       var credHref = safeUrl(entry.credentialUrl);
+      if (entry.type && entry.type.toLowerCase() === "certification" && !list.querySelector("#certifications")) {
+        li.id = "certifications";
+      }
       if (certImgSrc) {
         var certWrap = el("div", "timeline-cert-wrap");
         var certLink = el("a", "timeline-cert-thumb");
