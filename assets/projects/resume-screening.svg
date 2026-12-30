@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Resume Screening Agent candidate ranking dashboard preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050a18"/>
+      <stop offset="55%" stop-color="#0a122a"/>
+      <stop offset="100%" stop-color="#140e2a"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barMix" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.25" r="0.5">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+
+  <g stroke="#22d3ee" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200"/>
+    <path d="M240 0V675M480 0V675M720 0V675M960 0V675"/>
+  </g>
+
+  <!-- Window Frame -->
+  <rect x="64" y="54" width="1072" height="567" rx="18" fill="#080f24" fill-opacity="0.92" stroke="#00e5ff" stroke-opacity="0.34" stroke-width="1.5"/>
+  <path d="M64 72a18 18 0 0 1 18-18h1036a18 18 0 0 1 18 18v34H64z" fill="#0d1533"/>
+  <line x1="64" y1="106" x2="1136" y2="106" stroke="#334155" stroke-opacity="0.7"/>
+  <circle cx="96" cy="80" r="6" fill="#ff5f56"/>
+  <circle cx="118" cy="80" r="6" fill="#ffbd2e"/>
+  <circle cx="140" cy="80" r="6" fill="#27c93f"/>
+  <text x="176" y="85" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#94a3b8">resume-screening-agent // fastapi + embeddings</text>
+  <rect x="944" y="67" width="170" height="26" rx="13" fill="#22c55e" fill-opacity="0.16" stroke="#4ade80" stroke-opacity="0.45"/>
+  <text x="1029" y="84" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#86efac">LOCAL · NO API KEY</text>
+
+  <!-- Left Panel: Scoring Weights & Export -->
+  <rect x="96" y="132" width="320" height="458" rx="14" fill="#0d1533" stroke="#1e293b"/>
+  <text x="122" y="166" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#67e8f9">JOB MATCH WEIGHTS</text>
+  <text x="122" y="192" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">PDF · DOCX · TXT Batch Parser</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12">
+    <text x="122" y="236" fill="#e2e8f9">Semantic Similarity</text>
+    <text x="390" y="236" text-anchor="end" fill="#67e8f9">45%</text>
+    <rect x="122" y="248" width="268" height="10" rx="5" fill="#1e293b"/>
+    <rect x="122" y="248" width="192" height="10" rx="5" fill="url(#barMix)"/>
+
+    <text x="122" y="294" fill="#e2e8f9">Skill Overlap</text>
+    <text x="390" y="294" text-anchor="end" fill="#d8b4fe">35%</text>
+    <rect x="122" y="306" width="268" height="10" rx="5" fill="#1e293b"/>
+    <rect x="122" y="306" width="150" height="10" rx="5" fill="#a855f7"/>
+
+    <text x="122" y="352" fill="#e2e8f9">Experience Match</text>
+    <text x="390" y="352" text-anchor="end" fill="#4ade80">20%</text>
+    <rect x="122" y="364" width="268" height="10" rx="5" fill="#1e293b"/>
+    <rect x="122" y="364" width="96" height="10" rx="5" fill="#22c55e"/>
+  </g>
+
+  <line x1="122" y1="406" x2="390" y2="406" stroke="#1e293b"/>
+  <text x="122" y="436" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#94a3b8">FALLBACK ENGINE</text>
+  <rect x="122" y="450" width="268" height="44" rx="10" fill="#090f24" stroke="#334155"/>
+  <text x="140" y="476" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#cbd5e1">MiniLM-L6 → TF-IDF Ready</text>
+
+  <rect x="122" y="514" width="128" height="44" rx="10" fill="#00e5ff" fill-opacity="0.16" stroke="#00e5ff" stroke-opacity="0.55"/>
+  <text x="186" y="541" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#67e8f9">Export CSV</text>
+
+  <rect x="262" y="514" width="128" height="44" rx="10" fill="#a855f7" fill-opacity="0.18" stroke="#a855f7" stroke-opacity="0.55"/>
+  <text x="326" y="541" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#d8b4fe">Export JSON</text>
+
+  <!-- Right Panel: Ranked Candidates -->
+  <text x="444" y="158" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#e2e8f0">RANKED SHORTLIST (3 OF 48 RESUMES)</text>
+
+  <!-- Card 1 -->
+  <rect x="444" y="178" width="660" height="122" rx="14" fill="#0e1836" stroke="#00e5ff" stroke-opacity="0.55"/>
+  <circle cx="508" cy="239" r="34" fill="none" stroke="#1e293b" stroke-width="6"/>
+  <circle cx="508" cy="239" r="34" fill="none" stroke="#00e5ff" stroke-width="6" stroke-dasharray="196 220" stroke-linecap="round" transform="rotate(-90 508 239)"/>
+  <text x="508" y="245" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#f8fafc">92</text>
+  <text x="564" y="218" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">#1 · Candidate_A_Backend.pdf</text>
+  <text x="564" y="240" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#94a3b8">Matched: Python · FastAPI · PostgreSQL · Docker</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="10.5">
+    <rect x="564" y="256" width="70" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="599" y="272" text-anchor="middle" fill="#86efac">✓ Python</text>
+    <rect x="642" y="256" width="76" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="680" y="272" text-anchor="middle" fill="#86efac">✓ FastAPI</text>
+    <rect x="726" y="256" width="68" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="760" y="272" text-anchor="middle" fill="#86efac">✓ Docker</text>
+    <rect x="802" y="256" width="84" height="24" rx="12" fill="#a855f7" fill-opacity="0.18"/>
+    <text x="844" y="272" text-anchor="middle" fill="#d8b4fe">△ K8s opt</text>
+  </g>
+
+  <!-- Card 2 -->
+  <rect x="444" y="320" width="660" height="122" rx="14" fill="#0d1533" stroke="#334155"/>
+  <circle cx="508" cy="381" r="34" fill="none" stroke="#1e293b" stroke-width="6"/>
+  <circle cx="508" cy="381" r="34" fill="none" stroke="#a855f7" stroke-width="6" stroke-dasharray="178 220" stroke-linecap="round" transform="rotate(-90 508 381)"/>
+  <text x="508" y="387" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#f8fafc">84</text>
+  <text x="564" y="360" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">#2 · Candidate_B_FullStack.docx</text>
+  <text x="564" y="382" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#94a3b8">Matched: TypeScript · React · Node.js · SQL</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="10.5">
+    <rect x="564" y="398" width="68" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="598" y="414" text-anchor="middle" fill="#86efac">✓ React</text>
+    <rect x="640" y="398" width="84" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="682" y="414" text-anchor="middle" fill="#86efac">✓ Node.js</text>
+    <rect x="732" y="398" width="90" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16"/>
+    <text x="777" y="414" text-anchor="middle" fill="#fcd34d">− FastAPI</text>
+  </g>
+
+  <!-- Card 3 -->
+  <rect x="444" y="462" width="660" height="122" rx="14" fill="#0d1533" stroke="#1e293b"/>
+  <circle cx="508" cy="523" r="34" fill="none" stroke="#1e293b" stroke-width="6"/>
+  <circle cx="508" cy="523" r="34" fill="none" stroke="#38bdf8" stroke-width="6" stroke-dasharray="152 220" stroke-linecap="round" transform="rotate(-90 508 523)"/>
+  <text x="508" y="529" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#f8fafc">71</text>
+  <text x="564" y="502" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">#3 · Candidate_C_DataNLP.txt</text>
+  <text x="564" y="524" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#94a3b8">Matched: Python · scikit-learn · NLP · Pandas</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="10.5">
+    <rect x="564" y="540" width="70" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="599" y="556" text-anchor="middle" fill="#86efac">✓ Python</text>
+    <rect x="642" y="540" width="66" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="675" y="556" text-anchor="middle" fill="#86efac">✓ NLP</text>
+    <rect x="716" y="540" width="82" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16"/>
+    <text x="757" y="556" text-anchor="middle" fill="#fcd34d">− Docker</text>
+  </g>
+</svg>

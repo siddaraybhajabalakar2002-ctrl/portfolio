@@ -1,0 +1,8 @@
+# Keep local-only visual editor & auto-save helper off your public repo / live site
+editor.js
+editor.css
+local-server.py
+start-portfolio.bat
+__pycache__/
+*.pyc
+.data.*.tmp

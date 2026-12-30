@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Amazon Review Sentiment Analysis charts and confusion matrix preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0b122b"/>
+      <stop offset="100%" stop-color="#170f2e"/>
+    </linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.78" cy="0.3" r="0.45">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#orb)"/>
+  <g stroke="#22d3ee" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200"/>
+    <path d="M240 0V675M480 0V675M720 0V675M960 0V675"/>
+  </g>
+
+  <!-- Window -->
+  <rect x="64" y="54" width="1072" height="567" rx="18" fill="#080e22" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.5"/>
+  <path d="M64 72a18 18 0 0 1 18-18h1036a18 18 0 0 1 18 18v34H64z" fill="#0d1533"/>
+  <line x1="64" y1="106" x2="1136" y2="106" stroke="#334155" stroke-opacity="0.7"/>
+  <circle cx="96" cy="80" r="6" fill="#ff5f56"/>
+  <circle cx="118" cy="80" r="6" fill="#ffbd2e"/>
+  <circle cx="140" cy="80" r="6" fill="#27c93f"/>
+  <text x="176" y="85" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#94a3b8">sentiment-studio // react-18 + flask + pytorch</text>
+  <rect x="946" y="67" width="168" height="26" rx="13" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.48"/>
+  <text x="1030" y="84" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#67e8f9">JWT + SQLITE</text>
+
+  <!-- Top Left: Sentiment Distribution -->
+  <rect x="96" y="132" width="490" height="236" rx="14" fill="#0d1533" stroke="#1e293b"/>
+  <text x="122" y="164" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#e2e8f0">SENTIMENT DISTRIBUTION</text>
+
+  <!-- Donut Chart -->
+  <circle cx="222" cy="264" r="68" fill="none" stroke="#1e293b" stroke-width="24"/>
+  <circle cx="222" cy="264" r="68" fill="none" stroke="#00e5ff" stroke-width="24" stroke-dasharray="282 427" transform="rotate(-90 222 264)"/>
+  <circle cx="222" cy="264" r="68" fill="none" stroke="#a855f7" stroke-width="24" stroke-dasharray="78 427" stroke-dashoffset="-282" transform="rotate(-90 222 264)"/>
+  <circle cx="222" cy="264" r="68" fill="none" stroke="#fb7185" stroke-width="24" stroke-dasharray="67 427" stroke-dashoffset="-360" transform="rotate(-90 222 264)"/>
+  <text x="222" y="260" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700" fill="#f8fafc">66%</text>
+  <text x="222" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#67e8f9">POSITIVE</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12.5">
+    <rect x="342" y="214" width="12" height="12" rx="3" fill="#00e5ff"/>
+    <text x="366" y="225" fill="#e2e8f9">Positive</text>
+    <text x="546" y="225" text-anchor="end" fill="#67e8f9">66.1%</text>
+
+    <rect x="342" y="256" width="12" height="12" rx="3" fill="#a855f7"/>
+    <text x="366" y="267" fill="#e2e8f9">Neutral</text>
+    <text x="546" y="267" text-anchor="end" fill="#d8b4fe">18.2%</text>
+
+    <rect x="342" y="298" width="12" height="12" rx="3" fill="#fb7185"/>
+    <text x="366" y="309" fill="#e2e8f9">Negative</text>
+    <text x="546" y="309" text-anchor="end" fill="#fda4af">15.7%</text>
+  </g>
+
+  <!-- Top Right: Confusion Matrix -->
+  <rect x="610" y="132" width="494" height="236" rx="14" fill="#0d1533" stroke="#1e293b"/>
+  <text x="636" y="164" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#e2e8f0">MODEL EVALUATION · CONFUSION MATRIX</text>
+  <g font-family="ui-monospace, Menlo, monospace" text-anchor="middle">
+    <text x="748" y="194" font-size="10.5" fill="#94a3b8">Pred Neg</text>
+    <text x="872" y="194" font-size="10.5" fill="#94a3b8">Pred Pos</text>
+    <text x="668" y="248" font-size="10.5" fill="#94a3b8">Actual</text>
+    <text x="668" y="262" font-size="10.5" fill="#94a3b8">Neg</text>
+    <text x="668" y="318" font-size="10.5" fill="#94a3b8">Actual</text>
+    <text x="668" y="332" font-size="10.5" fill="#94a3b8">Pos</text>
+
+    <rect x="706" y="206" width="110" height="66" rx="10" fill="#00e5ff" fill-opacity="0.28" stroke="#00e5ff" stroke-opacity="0.55"/>
+    <text x="761" y="245" font-size="22" font-weight="700" fill="#f8fafc">TN</text>
+
+    <rect x="828" y="206" width="110" height="66" rx="10" fill="#1e293b" fill-opacity="0.6" stroke="#334155"/>
+    <text x="883" y="245" font-size="20" fill="#94a3b8">FP</text>
+
+    <rect x="706" y="284" width="110" height="66" rx="10" fill="#1e293b" fill-opacity="0.6" stroke="#334155"/>
+    <text x="761" y="323" font-size="20" fill="#94a3b8">FN</text>
+
+    <rect x="828" y="284" width="110" height="66" rx="10" fill="#a855f7" fill-opacity="0.32" stroke="#a855f7" stroke-opacity="0.65"/>
+    <text x="883" y="323" font-size="22" font-weight="700" fill="#f8fafc">TP</text>
+
+    <rect x="962" y="206" width="118" height="144" rx="10" fill="#090f24" stroke="#334155"/>
+    <text x="1021" y="242" font-size="10.5" fill="#94a3b8">STACK</text>
+    <text x="1021" y="268" font-size="12" fill="#67e8f9">VADER</text>
+    <text x="1021" y="294" font-size="12" fill="#d8b4fe">scikit</text>
+    <text x="1021" y="320" font-size="12" fill="#86efac">PyTorch</text>
+  </g>
+
+  <!-- Bottom: AI-Generated Review Detection Feed -->
+  <rect x="96" y="392" width="1008" height="198" rx="14" fill="#0d1533" stroke="#1e293b"/>
+  <text x="122" y="424" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#e2e8f0">RECENT ANALYZED REVIEWS · AI-GENERATED LIKELIHOOD</text>
+  <line x1="96" y1="438" x2="1104" y2="438" stroke="#1e293b"/>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12">
+    <text x="122" y="476" fill="#cbd5e1">"Battery lasts all week and sound clarity is remarkable."</text>
+    <rect x="742" y="459" width="110" height="24" rx="12" fill="#00e5ff" fill-opacity="0.16"/>
+    <text x="797" y="475" text-anchor="middle" font-size="11" fill="#67e8f9">POSITIVE</text>
+    <rect x="872" y="464" width="144" height="12" rx="6" fill="#1e293b"/>
+    <rect x="872" y="464" width="32" height="12" rx="6" fill="#4ade80"/>
+    <text x="1076" y="475" text-anchor="end" fill="#86efac">14% AI</text>
+
+    <line x1="122" y1="498" x2="1076" y2="498" stroke="#1e293b" stroke-opacity="0.6"/>
+
+    <text x="122" y="528" fill="#cbd5e1">"Exceeds expectations in every conceivable metric today."</text>
+    <rect x="742" y="511" width="110" height="24" rx="12" fill="#00e5ff" fill-opacity="0.16"/>
+    <text x="797" y="527" text-anchor="middle" font-size="11" fill="#67e8f9">POSITIVE</text>
+    <rect x="872" y="516" width="144" height="12" rx="6" fill="#1e293b"/>
+    <rect x="872" y="516" width="118" height="12" rx="6" fill="url(#grad)"/>
+    <text x="1076" y="527" text-anchor="end" fill="#d8b4fe">82% AI</text>
+
+    <line x1="122" y1="548" x2="1076" y2="548" stroke="#1e293b" stroke-opacity="0.6"/>
+
+    <text x="122" y="574" fill="#cbd5e1">"Arrived scratched and stopped charging after two days."</text>
+    <rect x="742" y="557" width="110" height="24" rx="12" fill="#fb7185" fill-opacity="0.18"/>
+    <text x="797" y="573" text-anchor="middle" font-size="11" fill="#fda4af">NEGATIVE</text>
+    <rect x="872" y="562" width="144" height="12" rx="6" fill="#1e293b"/>
+    <rect x="872" y="562" width="22" height="12" rx="6" fill="#4ade80"/>
+    <text x="1076" y="573" text-anchor="end" fill="#86efac">9% AI</text>
+  </g>
+</svg>

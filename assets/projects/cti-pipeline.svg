@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Cyber Threat Intelligence pipeline knowledge graph preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="60%" stop-color="#0a1026"/>
+      <stop offset="100%" stop-color="#180d2e"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="haloCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g stroke="#a855f7" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200"/>
+    <path d="M240 0V675M480 0V675M720 0V675M960 0V675"/>
+  </g>
+
+  <!-- Window Frame -->
+  <rect x="64" y="54" width="1072" height="567" rx="18" fill="#080d20" fill-opacity="0.92" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1.5"/>
+  <path d="M64 72a18 18 0 0 1 18-18h1036a18 18 0 0 1 18 18v34H64z" fill="#0e1430"/>
+  <line x1="64" y1="106" x2="1136" y2="106" stroke="#334155" stroke-opacity="0.7"/>
+  <circle cx="96" cy="80" r="6" fill="#ff5f56"/>
+  <circle cx="118" cy="80" r="6" fill="#ffbd2e"/>
+  <circle cx="140" cy="80" r="6" fill="#27c93f"/>
+  <text x="176" y="85" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#94a3b8">cti-pipeline // flask-api + networkx-graph</text>
+  <rect x="936" y="67" width="178" height="26" rx="13" fill="#a855f7" fill-opacity="0.18" stroke="#a855f7" stroke-opacity="0.5"/>
+  <text x="1025" y="84" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#d8b4fe">100+ ATT&amp;CK RULES</text>
+
+  <!-- 4-Stage Pipeline Header -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12">
+    <rect x="96" y="130" width="218" height="52" rx="10" fill="#0e1836" stroke="#00e5ff" stroke-opacity="0.55"/>
+    <text x="114" y="152" fill="#00e5ff" font-size="10.5">STAGE 01</text>
+    <text x="114" y="171" fill="#f8fafc" font-weight="600">IOC Extraction</text>
+
+    <path d="M322 156H348" stroke="#00e5ff" stroke-width="2" stroke-dasharray="4 3"/>
+
+    <rect x="356" y="130" width="222" height="52" rx="10" fill="#0e1836" stroke="#22d3ee" stroke-opacity="0.45"/>
+    <text x="374" y="152" fill="#67e8f9" font-size="10.5">STAGE 02</text>
+    <text x="374" y="171" fill="#f8fafc" font-weight="600">MITRE ATT&amp;CK Map</text>
+
+    <path d="M586 156H612" stroke="url(#edge)" stroke-width="2" stroke-dasharray="4 3"/>
+
+    <rect x="620" y="130" width="218" height="52" rx="10" fill="#151336" stroke="#a855f7" stroke-opacity="0.55"/>
+    <text x="638" y="152" fill="#c084fc" font-size="10.5">STAGE 03</text>
+    <text x="638" y="171" fill="#f8fafc" font-weight="600">Entity Relations</text>
+
+    <path d="M846 156H872" stroke="#a855f7" stroke-width="2" stroke-dasharray="4 3"/>
+
+    <rect x="880" y="130" width="224" height="52" rx="10" fill="#191338" stroke="#a855f7" stroke-opacity="0.7"/>
+    <text x="898" y="152" fill="#d8b4fe" font-size="10.5">STAGE 04</text>
+    <text x="898" y="171" fill="#f8fafc" font-weight="600">Knowledge Graph</text>
+  </g>
+
+  <!-- Graph Panel -->
+  <rect x="96" y="206" width="664" height="386" rx="14" fill="#090f24" stroke="#1e293b"/>
+  <circle cx="426" cy="396" r="145" fill="url(#haloCyan)"/>
+  <circle cx="566" cy="316" r="110" fill="url(#haloViolet)"/>
+
+  <!-- Graph Edges -->
+  <g stroke-width="2" stroke-opacity="0.75">
+    <line x1="426" y1="396" x2="236" y2="308" stroke="#00e5ff"/>
+    <line x1="426" y1="396" x2="258" y2="496" stroke="#00e5ff"/>
+    <line x1="426" y1="396" x2="566" y2="316" stroke="url(#edge)"/>
+    <line x1="426" y1="396" x2="612" y2="486" stroke="#a855f7"/>
+    <line x1="426" y1="396" x2="432" y2="258" stroke="#22d3ee"/>
+    <line x1="566" y1="316" x2="672" y2="262" stroke="#a855f7"/>
+    <line x1="566" y1="316" x2="612" y2="486" stroke="#a855f7" stroke-dasharray="5 4"/>
+    <line x1="236" y1="308" x2="432" y2="258" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <line x1="258" y1="496" x2="432" y2="540" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <line x1="432" y1="540" x2="612" y2="486" stroke="#a855f7" stroke-opacity="0.6"/>
+  </g>
+
+  <!-- Graph Nodes -->
+  <g font-family="ui-monospace, Menlo, monospace" text-anchor="middle">
+    <circle cx="426" cy="396" r="38" fill="#0d1b3a" stroke="#00e5ff" stroke-width="2.5"/>
+    <text x="426" y="393" font-size="11.5" font-weight="700" fill="#67e8f9">APT-29</text>
+    <text x="426" y="408" font-size="9" fill="#94a3b8">THREAT ACTOR</text>
+
+    <circle cx="236" cy="308" r="28" fill="#0b1530" stroke="#22d3ee" stroke-width="2"/>
+    <text x="236" y="306" font-size="10.5" fill="#e2e8f9">T1566</text>
+    <text x="236" y="319" font-size="8.5" fill="#67e8f9">Phishing</text>
+
+    <circle cx="432" cy="258" r="26" fill="#0b1530" stroke="#22d3ee" stroke-width="2"/>
+    <text x="432" y="256" font-size="10" fill="#e2e8f9">SHA-256</text>
+    <text x="432" y="269" font-size="8.5" fill="#67e8f9">IOC Hash</text>
+
+    <circle cx="566" cy="316" r="32" fill="#1b1138" stroke="#a855f7" stroke-width="2.2"/>
+    <text x="566" y="314" font-size="10.5" font-weight="700" fill="#d8b4fe">T1059</text>
+    <text x="566" y="328" font-size="8.5" fill="#cbd5e1">Execution</text>
+
+    <circle cx="672" cy="262" r="24" fill="#1b1138" stroke="#c084fc" stroke-width="1.8"/>
+    <text x="672" y="260" font-size="9.5" fill="#f1f5f9">C2 IP</text>
+    <text x="672" y="272" font-size="8" fill="#d8b4fe">185.x.x</text>
+
+    <circle cx="258" cy="496" r="27" fill="#0b1530" stroke="#22d3ee" stroke-width="1.8"/>
+    <text x="258" y="494" font-size="10" fill="#e2e8f9">CVE</text>
+    <text x="258" y="506" font-size="8.5" fill="#67e8f9">2024-xxxx</text>
+
+    <circle cx="612" cy="486" r="29" fill="#1b1138" stroke="#a855f7" stroke-width="2"/>
+    <text x="612" y="484" font-size="10" fill="#e2e8f9">T1071</text>
+    <text x="612" y="497" font-size="8.5" fill="#d8b4fe">App Layer</text>
+
+    <circle cx="432" cy="540" r="24" fill="#0e1730" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="432" y="538" font-size="9.5" fill="#e2e8f9">spaCy</text>
+    <text x="432" y="550" font-size="8" fill="#94a3b8">NER</text>
+  </g>
+
+  <!-- Right Intel Brief Card -->
+  <rect x="784" y="206" width="320" height="386" rx="14" fill="#0d132e" stroke="#334155"/>
+  <text x="808" y="238" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#67e8f9">EXTRACTED IOCs &amp; BRIEF</text>
+  <line x1="784" y1="252" x2="1104" y2="252" stroke="#1e293b"/>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11.5">
+    <rect x="808" y="270" width="272" height="58" rx="9" fill="#090f24" stroke="#00e5ff" stroke-opacity="0.35"/>
+    <text x="824" y="292" fill="#94a3b8" font-size="10">IPV4 / DOMAIN</text>
+    <text x="824" y="314" fill="#67e8f9">4 indicators · 2 C2 nodes</text>
+
+    <rect x="808" y="342" width="272" height="58" rx="9" fill="#090f24" stroke="#a855f7" stroke-opacity="0.35"/>
+    <text x="824" y="364" fill="#94a3b8" font-size="10">TECHNIQUES MAPPED</text>
+    <text x="824" y="386" fill="#d8b4fe">T1566 · T1059 · T1071</text>
+
+    <rect x="808" y="414" width="272" height="58" rx="9" fill="#090f24" stroke="#334155"/>
+    <text x="824" y="436" fill="#94a3b8" font-size="10">GRAPH QUERY API</text>
+    <text x="824" y="458" fill="#4ade80">GET /api/graph?node=APT-29</text>
+
+    <rect x="808" y="492" width="272" height="74" rx="9" fill="url(#edge)" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.4"/>
+    <text x="824" y="516" fill="#e2e8f9" font-size="10.5" font-weight="600">LLM THREAT SUMMARY</text>
+    <text x="824" y="537" fill="#cbd5e1" font-size="10.5">Phishing payload → PowerShell</text>
+    <text x="824" y="553" fill="#cbd5e1" font-size="10.5">beaconing via HTTPS channel.</text>
+  </g>
+</svg>

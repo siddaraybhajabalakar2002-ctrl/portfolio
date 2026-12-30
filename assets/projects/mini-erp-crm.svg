@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Mini ERP and CRM Operations Portal dashboard preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060a1a"/>
+      <stop offset="55%" stop-color="#0b122b"/>
+      <stop offset="100%" stop-color="#130e2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="glowCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="0.85" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="0.18" cy="0.82" r="0.45">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#orb1)"/>
+  <rect width="1200" height="675" fill="url(#orb2)"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#22d3ee" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200"/>
+    <path d="M240 0V675M480 0V675M720 0V675M960 0V675"/>
+  </g>
+
+  <!-- App Window -->
+  <rect x="64" y="54" width="1072" height="567" rx="18" fill="#090f24" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <path d="M64 72a18 18 0 0 1 18-18h1036a18 18 0 0 1 18 18v34H64z" fill="#0d1533"/>
+  <line x1="64" y1="106" x2="1136" y2="106" stroke="#334155" stroke-opacity="0.7"/>
+  <circle cx="96" cy="80" r="6" fill="#ff5f56"/>
+  <circle cx="118" cy="80" r="6" fill="#ffbd2e"/>
+  <circle cx="140" cy="80" r="6" fill="#27c93f"/>
+  <text x="176" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#94a3b8">erp-crm-portal // admin-workspace</text>
+  <rect x="978" y="67" width="136" height="26" rx="13" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.5"/>
+  <text x="1046" y="84" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#67e8f9">RBAC: 4 ROLES</text>
+
+  <!-- Sidebar -->
+  <rect x="64" y="106" width="212" height="515" fill="#0b122b" fill-opacity="0.8"/>
+  <line x1="276" y1="106" x2="276" y2="621" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="86" y="132" width="168" height="38" rx="9" fill="url(#accent)" fill-opacity="0.22" stroke="#00e5ff" stroke-opacity="0.45"/>
+  <circle cx="108" cy="151" r="5" fill="#00e5ff"/>
+  <text x="124" y="156" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Overview</text>
+
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">
+    <rect x="103" y="191" width="10" height="10" rx="2" fill="#475569"/>
+    <text x="124" y="201">CRM Follow-ups</text>
+    <rect x="103" y="233" width="10" height="10" rx="2" fill="#475569"/>
+    <text x="124" y="243">Inventory Stock</text>
+    <rect x="103" y="275" width="10" height="10" rx="2" fill="#475569"/>
+    <text x="124" y="285">Sales Challans</text>
+    <rect x="103" y="317" width="10" height="10" rx="2" fill="#475569"/>
+    <text x="124" y="327">PDF Invoices</text>
+    <rect x="103" y="359" width="10" height="10" rx="2" fill="#475569"/>
+    <text x="124" y="369">Audit Logs</text>
+  </g>
+
+  <!-- Active roles pill list -->
+  <text x="90" y="454" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#64748b" letter-spacing="1.2">ACCESS ROLES</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11">
+    <rect x="88" y="468" width="76" height="24" rx="6" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.4"/>
+    <text x="126" y="484" text-anchor="middle" fill="#67e8f9">Admin</text>
+    <rect x="172" y="468" width="76" height="24" rx="6" fill="#a855f7" fill-opacity="0.16" stroke="#a855f7" stroke-opacity="0.4"/>
+    <text x="210" y="484" text-anchor="middle" fill="#d8b4fe">Sales</text>
+    <rect x="88" y="502" width="88" height="24" rx="6" fill="#1e293b"/>
+    <text x="132" y="518" text-anchor="middle" fill="#cbd5e1">Warehouse</text>
+    <rect x="184" y="502" width="68" height="24" rx="6" fill="#1e293b"/>
+    <text x="218" y="518" text-anchor="middle" fill="#cbd5e1">Accts</text>
+  </g>
+  <text x="90" y="576" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#22c55e">● Prisma Atomic TX</text>
+
+  <!-- KPI Row -->
+  <g>
+    <rect x="304" y="132" width="192" height="92" rx="12" fill="#101a38" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <text x="322" y="158" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#94a3b8">ACTIVE ORDERS</text>
+    <text x="322" y="196" font-family="ui-monospace, Menlo, monospace" font-size="28" font-weight="700" fill="#f8fafc">1,284</text>
+    <text x="416" y="196" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#22d3ee">+14.2%</text>
+
+    <rect x="514" y="132" width="192" height="92" rx="12" fill="#101a38" stroke="#a855f7" stroke-opacity="0.35"/>
+    <text x="532" y="158" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#94a3b8">LOW-STOCK ALERTS</text>
+    <text x="532" y="196" font-family="ui-monospace, Menlo, monospace" font-size="28" font-weight="700" fill="#f8fafc">07</text>
+    <text x="582" y="196" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#d8b4fe">guarded</text>
+
+    <rect x="724" y="132" width="192" height="92" rx="12" fill="#101a38" stroke="#334155"/>
+    <text x="742" y="158" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#94a3b8">PDF INVOICES</text>
+    <text x="742" y="196" font-family="ui-monospace, Menlo, monospace" font-size="28" font-weight="700" fill="#f8fafc">412</text>
+    <text x="814" y="196" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#4ade80">verified</text>
+
+    <rect x="934" y="132" width="174" height="92" rx="12" fill="#101a38" stroke="#334155"/>
+    <text x="952" y="158" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#94a3b8">STOCK ERRORS</text>
+    <text x="952" y="196" font-family="ui-monospace, Menlo, monospace" font-size="28" font-weight="700" fill="#22d3ee">0</text>
+    <text x="984" y="196" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#94a3b8">immutable</text>
+  </g>
+
+  <!-- Chart Card -->
+  <rect x="304" y="246" width="804" height="162" rx="12" fill="#0d1533" stroke="#1e293b"/>
+  <text x="326" y="276" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="600" fill="#e2e8f0">INVENTORY &amp; DISPATCH VELOCITY</text>
+  <rect x="984" y="259" width="102" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="1035" y="275" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#67e8f9">PostgreSQL</text>
+  <path d="M326 378 L410 356 L495 362 L580 326 L665 338 L750 298 L835 316 L920 288 L1005 300 L1086 278 L1086 388 L326 388 Z" fill="url(#glowCyan)"/>
+  <path d="M326 378 L410 356 L495 362 L580 326 L665 338 L750 298 L835 316 L920 288 L1005 300 L1086 278" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="750" cy="298" r="5" fill="#00e5ff"/>
+  <circle cx="920" cy="288" r="5" fill="#a855f7"/>
+  <circle cx="1086" cy="278" r="5" fill="#00e5ff"/>
+
+  <!-- Transactions Table -->
+  <rect x="304" y="428" width="804" height="168" rx="12" fill="#0d1533" stroke="#1e293b"/>
+  <text x="326" y="458" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#e2e8f0">RECENT SALES CHALLANS (PRICE SNAPSHOT LOCKED)</text>
+  <line x1="304" y1="472" x2="1108" y2="472" stroke="#1e293b"/>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#cbd5e1">
+    <text x="326" y="502" fill="#67e8f9">#CH-2048</text>
+    <text x="454" y="502">Apex Wholesale</text>
+    <text x="690" y="502">240 units</text>
+    <rect x="850" y="486" width="96" height="22" rx="11" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="898" y="501" text-anchor="middle" font-size="10.5" fill="#4ade80">LOCKED</text>
+    <text x="1084" y="502" text-anchor="end" fill="#e2e8f9">PDFKit ↗</text>
+
+    <line x1="326" y1="518" x2="1084" y2="518" stroke="#1e293b" stroke-opacity="0.65"/>
+
+    <text x="326" y="542" fill="#67e8f9">#CH-2047</text>
+    <text x="454" y="542">Metro Distributors</text>
+    <text x="690" y="542">118 units</text>
+    <rect x="850" y="526" width="96" height="22" rx="11" fill="#00e5ff" fill-opacity="0.15"/>
+    <text x="898" y="541" text-anchor="middle" font-size="10.5" fill="#67e8f9">AUDITED</text>
+    <text x="1084" y="542" text-anchor="end" fill="#e2e8f9">PDFKit ↗</text>
+
+    <line x1="326" y1="558" x2="1084" y2="558" stroke="#1e293b" stroke-opacity="0.65"/>
+
+    <text x="326" y="578" fill="#67e8f9">#CH-2046</text>
+    <text x="454" y="578">Kaveri Traders</text>
+    <text x="690" y="578">64 units</text>
+    <rect x="850" y="563" width="96" height="22" rx="11" fill="#a855f7" fill-opacity="0.2"/>
+    <text x="898" y="578" text-anchor="middle" font-size="10.5" fill="#d8b4fe">LOW ALERT</text>
+    <text x="1084" y="578" text-anchor="end" fill="#e2e8f9">Atomic ✓</text>
+  </g>
+</svg>
