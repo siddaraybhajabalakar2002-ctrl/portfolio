@@ -1191,7 +1191,7 @@
 
     var loading = false;
 
-    btn.addEventListener("click", function () {
+    function openEditor() {
       if (window.PORTFOLIO_OPEN_EDITOR) {
         window.PORTFOLIO_OPEN_EDITOR();
         return;
@@ -1216,7 +1216,18 @@
           loading = false;
           btn.hidden = true;
         });
-    });
+    }
+
+    btn.addEventListener("click", openEditor);
+
+    function checkEditHash() {
+      if (window.location.hash === "#edit" || /(^|[?&])edit=1(&|$)/.test(window.location.search)) {
+        openEditor();
+      }
+    }
+
+    window.addEventListener("hashchange", checkEditHash);
+    setTimeout(checkEditHash, 80);
   }
 
   /* Run immediately so hero, resume button, and projects render without delay */
