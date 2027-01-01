@@ -163,6 +163,10 @@
     if (brandName) brandName.textContent = p.name;
     if (brandRole) brandRole.textContent = p.targetRole;
     if (headerAvail && p.availability) headerAvail.textContent = p.availability;
+    var factLoc = document.getElementById("fact-location");
+    var factStatus = document.getElementById("fact-status");
+    if (factLoc && p.location) factLoc.textContent = p.location;
+    if (factStatus && p.availability) factStatus.textContent = p.availability;
 
     if (heroName) {
       var parts = String(p.name || "").trim().split(/\s+/);
@@ -375,6 +379,13 @@
         if (entry.period) top.appendChild(el("span", "edu-period", entry.period));
         li.appendChild(top);
         if (entry.organization) li.appendChild(el("p", "edu-org", entry.organization));
+        if (Array.isArray(entry.highlights) && entry.highlights.length) {
+          var ul = el("ul", "edu-highlights");
+          entry.highlights.forEach(function (pt) {
+            ul.appendChild(el("li", "", pt));
+          });
+          li.appendChild(ul);
+        }
         eduList.appendChild(li);
       });
     }

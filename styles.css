@@ -969,6 +969,17 @@ a {
   color: var(--text-muted);
 }
 
+.edu-highlights {
+  margin: 8px 0 0;
+  padding-left: 16px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
 /* Skills Pill Grid */
 .skill-filters {
   display: flex;
@@ -1099,17 +1110,68 @@ a {
   background: var(--bg-elev);
 }
 
+/* Separate About Me Editorial Band */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (min-width: 820px) {
+  .about-grid {
+    grid-template-columns: 0.42fr 1fr;
+    gap: 48px;
+  }
+}
+
 .about-copy {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  font-size: 0.85rem;
-  line-height: 1.55;
+  gap: 12px;
+  font-size: 0.96rem;
+  line-height: 1.68;
   color: var(--text-secondary);
 }
 
 .about-copy p {
   margin: 0;
+}
+
+.about-facts {
+  margin: 24px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .about-facts {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.fact-item {
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--red);
+}
+
+.fact-item dt {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red-text);
+  margin-bottom: 4px;
+}
+
+.fact-item dd {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text);
 }
 
 /* Work Process */

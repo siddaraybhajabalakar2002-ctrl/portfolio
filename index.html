@@ -105,6 +105,7 @@
           <ul class="nav-list">
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
+            <li><a href="#about">About</a></li>
             <li><a href="#certifications">Certificates</a></li>
             <li><a href="#process">Process</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -173,6 +174,7 @@
         <ul class="mobile-nav-list">
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#certifications">Certificates</a></li>
           <li><a href="#process">Process</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -266,22 +268,44 @@
         </div>
       </section>
 
-      <!-- 4. Editorial 3-Column Band: Education & About | Work Process | Statement Card -->
+      <!-- 4. About (Separate Editorial Band) -->
+      <section class="band band-about" id="about" aria-labelledby="about-heading">
+        <div class="container about-grid">
+          <div class="about-head">
+            <p class="mini-label">Profile</p>
+            <h2 class="band-title" id="about-heading">About Me</h2>
+          </div>
+          <div class="about-main">
+            <div class="about-copy about-copy-lg" id="about-copy"></div>
+            <dl class="about-facts">
+              <div class="fact-item">
+                <dt>Degree</dt>
+                <dd>MCA · 2024–2026</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Location</dt>
+                <dd id="fact-location">Bengaluru, India</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Focus</dt>
+                <dd>Full-Stack &amp; AI/NLP</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Status</dt>
+                <dd id="fact-status">Open to Roles</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Editorial 3-Column Band: Education | Work Process | Statement Card -->
       <section class="band band-editorial" id="education-skills" aria-labelledby="edu-skills-heading">
         <div class="container editorial-grid">
-          <!-- Column 1: Education & Profile -->
+          <!-- Column 1: Education Only -->
           <div class="ed-col">
-            <h2 class="col-title" id="edu-skills-heading">Education &amp; Profile</h2>
-
-            <div class="edu-block">
-              <h3 class="mini-label">Education &amp; Milestones</h3>
-              <ol class="edu-list" id="edu-list"></ol>
-            </div>
-
-            <div class="about-mini">
-              <h3 class="mini-label">About</h3>
-              <div class="about-copy" id="about-copy"></div>
-            </div>
+            <h2 class="col-title" id="edu-skills-heading">Education</h2>
+            <ol class="edu-list" id="edu-list"></ol>
           </div>
 
           <!-- Column 2: Work Process -->
