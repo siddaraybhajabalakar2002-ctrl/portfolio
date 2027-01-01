@@ -12,7 +12,7 @@ window.PORTFOLIO_DATA = {
     "location": "Bengaluru, India",
     "availability": "Open to internships & full-time roles",
     "valueStatement": "MCA student building full-stack web applications and practical NLP pipelines with Python, TypeScript, React, and FastAPI.",
-    "photo": "assets/photo.jpg",
+    "photo": "assets/photo-cutout.webp",
     "photoAlt": "Portrait of Siddaray Bhajabalakar",
     "resumeUrl": "",
     "siteUrl": "https://siddaraybhajabalakar2002-ctrl.github.io/portfolio/"

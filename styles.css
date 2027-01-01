@@ -514,21 +514,16 @@ a {
 }
 
 .hero-portrait-wrap::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--portrait-fade);
-  pointer-events: none;
-  z-index: 2;
+  content: none;
 }
 
 .portrait-glow {
   position: absolute;
-  bottom: 18%;
-  width: 280px;
-  height: 280px;
+  bottom: 22%;
+  width: 300px;
+  height: 300px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(214, 31, 38, 0.35) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(214, 31, 38, 0.28) 0%, transparent 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -538,28 +533,12 @@ a {
   z-index: 1;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  filter: contrast(1.04);
-}
-
-.hero-portrait-wrap::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(to top, var(--bg) 3%, rgba(8, 8, 8, 0.55) 22%, transparent 45%),
-    linear-gradient(to right, var(--bg) 0%, transparent 16%, transparent 84%, var(--bg) 100%);
-  pointer-events: none;
-  z-index: 2;
-}
-
-[data-theme="light"] .hero-portrait-wrap::after {
-  background: linear-gradient(to top, var(--bg) 3%, rgba(244, 242, 238, 0.45) 20%, transparent 42%);
+  object-fit: contain;
+  object-position: center bottom;
 }
 
 [data-theme="light"] .avatar-photo {
-  border: 1px solid var(--border);
+  border: none;
 }
 
 /* Right Column: Callout & Stats */
