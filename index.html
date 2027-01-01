@@ -9,7 +9,7 @@
       content="Portfolio of Siddaray Bhajabalakar, an MCA student in Bengaluru building full-stack web applications and practical NLP pipelines with Python, TypeScript, React, and FastAPI."
     />
     <meta name="author" content="Siddaray Bhajabalakar" />
-    <meta name="theme-color" content="#050814" />
+    <meta name="theme-color" content="#080808" />
     <link
       rel="canonical"
       href="https://siddaraybhajabalakar2002-ctrl.github.io/portfolio/"
@@ -57,23 +57,23 @@
 
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
-    <!-- Fonts: async load so first paint is never blocked -->
+    <!-- Editorial Fonts: Anton (poster display), Caveat (script), Inter (body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="preload"
       as="style"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript>
       <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet"
       />
     </noscript>
 
-    <!-- Default to dark mode, respect saved user preference without flash -->
+    <!-- Default to dark obsidian editorial theme, respect saved preference -->
     <script>
       (function () {
         try {
@@ -95,30 +95,37 @@
       <div class="container header-inner">
         <a class="brand" href="#top">
           <span class="brand-mark" id="brand-monogram" aria-hidden="true">SB</span>
-          <span class="brand-name" id="brand-name">Siddaray Bhajabalakar</span>
+          <span class="brand-text">
+            <span class="brand-name" id="brand-name">Siddaray Bhajabalakar</span>
+            <span class="brand-sub" id="brand-role-micro">Full-Stack &amp; AI/NLP</span>
+          </span>
         </a>
 
         <nav class="site-nav" aria-label="Primary navigation">
-          <ul class="nav-list" id="nav-list">
+          <ul class="nav-list">
             <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#timeline">Experience</a></li>
+            <li><a href="#education-skills">Skills</a></li>
             <li><a href="#certifications">Certificates</a></li>
-            <li><a href="#about">About</a></li>
+            <li><a href="#process">Process</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
 
         <div class="header-actions">
+          <span class="header-status">
+            <span class="status-spark" aria-hidden="true">✦</span>
+            <span id="header-availability">Open to Work</span>
+          </span>
+
           <button
             type="button"
             class="icon-btn"
             id="edit-toggle"
             aria-label="Edit portfolio"
-            title="Edit portfolio & add photo (local only)"
+            title="Edit portfolio & photo (local only)"
             hidden
           >
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 20h9"></path>
               <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
             </svg>
@@ -132,11 +139,11 @@
             aria-pressed="true"
             title="Toggle dark/light mode"
           >
-            <svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="icon icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"></circle>
               <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
             </svg>
-            <svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
             </svg>
           </button>
@@ -149,12 +156,12 @@
             aria-expanded="false"
             aria-controls="mobile-nav"
           >
-            <svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <line x1="4" y1="7" x2="20" y2="7"></line>
               <line x1="4" y1="12" x2="20" y2="12"></line>
               <line x1="4" y1="17" x2="20" y2="17"></line>
             </svg>
-            <svg class="icon icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <svg class="icon icon-close" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <line x1="6" y1="6" x2="18" y2="18"></line>
               <line x1="18" y1="6" x2="6" y2="18"></line>
             </svg>
@@ -165,153 +172,212 @@
       <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
         <ul class="mobile-nav-list">
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#timeline">Experience</a></li>
+          <li><a href="#education-skills">Skills</a></li>
           <li><a href="#certifications">Certificates</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="#process">Process</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </header>
 
     <main id="main-content">
-      <!-- 1. Hero with static fallback + lazy Three.js particle network -->
-      <section class="hero" id="hero" aria-labelledby="hero-name">
-        <div class="hero-bg" aria-hidden="true">
-          <div class="hero-grid-pattern"></div>
-          <div class="hero-orb hero-orb-cyan"></div>
-          <div class="hero-orb hero-orb-violet"></div>
-          <canvas id="hero-canvas" class="hero-canvas"></canvas>
-          <div class="hero-scrim"></div>
-        </div>
+      <!-- 1. Editorial Poster Hero -->
+      <section class="hero-poster" id="hero" aria-labelledby="hero-name">
+        <div class="hero-ambient" aria-hidden="true"></div>
+        <div class="hero-mega-word" aria-hidden="true">PORTFOLIO</div>
 
-        <div class="container hero-grid">
-          <div class="hero-content">
-            <p class="hero-eyebrow" id="hero-meta">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span>MCA Student · Fresher · Bengaluru, India</span>
-            </p>
-            <h1 class="hero-title" id="hero-name">Siddaray Bhajabalakar</h1>
+        <div class="container hero-stage">
+          <!-- Left: Intro, Name, Role, Actions -->
+          <div class="hero-left">
+            <p class="hero-script">Hello, I&rsquo;m</p>
+            <h1 class="hero-name" id="hero-name">Siddaray<br />Bhajabalakar</h1>
             <p class="hero-role" id="hero-role">Full-Stack &amp; AI/NLP Developer</p>
             <p class="hero-value" id="hero-value">
               MCA student building full-stack web applications and practical NLP pipelines with Python, TypeScript, React, and FastAPI.
             </p>
+            <p class="hero-location" id="hero-meta">
+              <span class="loc-dot" aria-hidden="true"></span>
+              <span>Bengaluru, India · MCA 2024–2026</span>
+            </p>
             <div class="hero-actions">
               <a class="btn btn-primary" id="resume-btn" href="#contact">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="7 10 12 15 17 10"></polyline>
-                  <line x1="12" y1="15" x2="12" y2="3"></line>
-                </svg>
                 <span>Download Resume</span>
+                <span aria-hidden="true">↓</span>
               </a>
-              <a class="btn btn-secondary" href="#projects">View Projects</a>
-              <a class="btn btn-ghost" href="#contact">Contact Me</a>
+              <a class="btn btn-outline" href="#projects">View Projects</a>
             </div>
             <p class="resume-notice" id="resume-notice" role="status" aria-live="polite" hidden></p>
           </div>
 
-          <div class="hero-terminal-wrap">
-            <div class="hero-avatar-row" id="hero-media">
-              <div class="avatar-monogram" id="avatar-fallback" aria-hidden="true">SB</div>
-              <div class="avatar-caption">
-                <span class="avatar-handle">@siddaray-bhajabalakar</span>
-                <span class="avatar-status" id="hero-availability">Open to internships &amp; full-time roles</span>
-              </div>
+          <!-- Center: Editorial Cutout Portrait -->
+          <div class="hero-portrait-wrap" id="hero-media">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-fallback" id="avatar-fallback" aria-hidden="true">SB</div>
+          </div>
+
+          <!-- Right: Tagline + Real Stats -->
+          <div class="hero-right">
+            <div class="hero-callout">
+              <span class="callout-badge" aria-hidden="true">✦</span>
+              <p>Turning ideas into reliable full-stack &amp; AI experiences.</p>
             </div>
 
-            <div class="terminal-window" role="region" aria-label="Interactive developer introduction terminal">
-              <div class="terminal-bar">
-                <div class="terminal-dots" aria-hidden="true">
-                  <span class="dot dot-red"></span>
-                  <span class="dot dot-amber"></span>
-                  <span class="dot dot-green"></span>
-                </div>
-                <span class="terminal-title">siddaray@dev: ~/portfolio</span>
-                <span class="terminal-pill">zsh</span>
+            <dl class="hero-stats" id="hero-stats">
+              <div class="stat-row">
+                <dt class="stat-label">Projects<br />Built</dt>
+                <dd class="stat-num" id="stat-projects">04</dd>
               </div>
-              <div class="terminal-body" id="terminal-body">
-                <div class="terminal-line">
-                  <span class="term-prompt">$</span> <span class="term-cmd">whoami</span>
-                </div>
-                <div class="terminal-out">siddaray.bhajabalakar</div>
-                <div class="terminal-line">
-                  <span class="term-prompt">$</span> <span class="term-cmd">cat role.txt</span>
-                </div>
-                <div class="terminal-out">Full-Stack &amp; AI/NLP Developer</div>
+              <div class="stat-row">
+                <dt class="stat-label">Verified<br />Certificates</dt>
+                <dd class="stat-num" id="stat-certs">02</dd>
               </div>
-            </div>
+              <div class="stat-row">
+                <dt class="stat-label">Core Tech<br />Skills</dt>
+                <dd class="stat-num" id="stat-skills">36+</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </section>
 
-      <!-- 2. Featured Projects -->
-      <section class="section" id="projects" aria-labelledby="projects-heading">
+      <!-- 2. Selected Projects -->
+      <section class="band band-projects" id="projects" aria-labelledby="projects-heading">
         <div class="container">
-          <div class="section-head">
-            <p class="section-kicker">// 01. WORK</p>
-            <h2 class="section-title" id="projects-heading">Featured Projects</h2>
-            <p class="section-subtitle">Selected full-stack systems, security APIs, and applied NLP pipelines — with live previews and clean architectures.</p>
+          <div class="band-head">
+            <h2 class="band-title" id="projects-heading">Selected Projects</h2>
+            <a class="band-link" id="all-projects-link" href="https://github.com/siddaraybhajabalakar2002-ctrl" target="_blank" rel="noopener noreferrer">
+              <span>All on GitHub</span>
+              <span aria-hidden="true">→</span>
+            </a>
           </div>
           <div class="projects-grid" id="projects-grid"></div>
         </div>
       </section>
 
-      <!-- 3. Skills -->
-      <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
-        <div class="container">
-          <div class="section-head">
-            <p class="section-kicker">// 02. TOOLKIT</p>
-            <h2 class="section-title" id="skills-heading">Skills &amp; Tech Stack</h2>
-            <p class="section-subtitle">Filter by domain or click any technology icon to see where I use it across my projects.</p>
-          </div>
+      <!-- 3. Editorial 3-Column Band: Education & Skills | Work Process | Statement Card -->
+      <section class="band band-editorial" id="education-skills" aria-labelledby="edu-skills-heading">
+        <div class="container editorial-grid">
+          <!-- Column 1: Education & Skills -->
+          <div class="ed-col">
+            <h2 class="col-title" id="edu-skills-heading">Education &amp; Skills</h2>
 
-          <div class="skill-filters" id="skill-filters" role="group" aria-label="Filter skills by category"></div>
-          <div class="skill-status" id="skill-status" role="status" aria-live="polite" hidden></div>
-          <div class="skills-icon-grid" id="skills-grid"></div>
-        </div>
-      </section>
-
-      <!-- 4. Experience & Education Timeline -->
-      <section class="section" id="timeline" aria-labelledby="timeline-heading">
-        <div class="container">
-          <div class="section-head">
-            <p class="section-kicker">// 03. PATH</p>
-            <h2 class="section-title" id="timeline-heading">Experience, Education &amp; Certifications</h2>
-            <p class="section-subtitle">Academic foundation, engineering milestones, and verified certificates.</p>
-          </div>
-          <div class="timeline-wrap">
-            <div class="timeline-track" aria-hidden="true">
-              <div class="timeline-progress" id="timeline-progress"></div>
+            <div class="edu-block">
+              <h3 class="mini-label">Education</h3>
+              <ol class="edu-list" id="edu-list"></ol>
             </div>
-            <ol class="timeline" id="timeline-list"></ol>
-          </div>
-        </div>
-      </section>
 
-      <!-- 5. Short About -->
-      <section class="section section-alt" id="about" aria-labelledby="about-heading">
-        <div class="container">
-          <div class="about-block">
-            <p class="section-kicker">// 04. PROFILE</p>
-            <h2 class="section-title" id="about-heading">About</h2>
-            <div class="about-copy" id="about-copy"></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 6. Contact -->
-      <section class="section" id="contact" aria-labelledby="contact-heading">
-        <div class="container">
-          <div class="contact-card">
-            <div class="contact-copy">
-              <p class="section-kicker">// 05. CONNECT</p>
-              <h2 class="section-title" id="contact-heading">Get in Touch</h2>
-              <p class="section-subtitle" id="contact-subtitle">
-                Open to internships &amp; full-time roles. Connect with me on LinkedIn or explore my work on GitHub.
-              </p>
+            <div class="skills-block" id="skills">
+              <h3 class="mini-label">Skills</h3>
+              <div class="skill-filters" id="skill-filters" role="group" aria-label="Filter skills by category"></div>
+              <div class="skill-status" id="skill-status" role="status" aria-live="polite" hidden></div>
+              <div class="skills-pill-grid" id="skills-grid"></div>
             </div>
-            <div class="contact-links" id="contact-links"></div>
+          </div>
+
+          <!-- Column 2: Work Process -->
+          <div class="ed-col" id="process">
+            <h2 class="col-title">Work Process</h2>
+            <ol class="process-list">
+              <li class="process-step">
+                <span class="step-num">01</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.2" y2="16.2"></line></svg>
+                </span>
+                <div class="step-copy">
+                  <h3 class="step-title">Discover</h3>
+                  <p>Understanding goals, user workflows, and real project constraints.</p>
+                </div>
+              </li>
+              <li class="process-step">
+                <span class="step-num">02</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2v.3h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"></path></svg>
+                </span>
+                <div class="step-copy">
+                  <h3 class="step-title">Architect</h3>
+                  <p>Planning API contracts, database schemas, and NLP/ML pipelines.</p>
+                </div>
+              </li>
+              <li class="process-step">
+                <span class="step-num">03</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </span>
+                <div class="step-copy">
+                  <h3 class="step-title">Design</h3>
+                  <p>Crafting sharp, accessible interfaces focused on speed and clarity.</p>
+                </div>
+              </li>
+              <li class="process-step">
+                <span class="step-num">04</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </span>
+                <div class="step-copy">
+                  <h3 class="step-title">Develop</h3>
+                  <p>Building reliable full-stack apps with TypeScript, React, Python &amp; FastAPI.</p>
+                </div>
+              </li>
+              <li class="process-step">
+                <span class="step-num">05</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </span>
+                <div class="step-copy">
+                  <h3 class="step-title">Deliver</h3>
+                  <p>Dockerizing, testing, optimizing performance, and shipping cleanly.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Column 3: Crimson Statement Card -->
+          <aside class="ed-quote-card" aria-label="Developer philosophy">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote class="quote-text">
+              Good software is not just how it looks, but how reliably it works.
+            </blockquote>
+            <p class="quote-sig" id="quote-sig">Siddaray</p>
+            <div class="quote-foot">
+              <p>Let&rsquo;s build something great together.</p>
+              <span class="quote-star" aria-hidden="true">✦</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 4. Verified Certificates -->
+      <section class="band band-certs" id="certifications" aria-labelledby="certs-heading">
+        <div class="container">
+          <div class="band-head">
+            <h2 class="band-title" id="certs-heading">Certifications</h2>
+            <p class="band-meta" id="certs-sub">Verified credentials &amp; challenge participation</p>
+          </div>
+          <div class="certs-grid" id="certs-grid"></div>
+        </div>
+      </section>
+
+      <!-- 5. Contact Footer Band -->
+      <section class="band band-contact" id="contact" aria-labelledby="contact-heading">
+        <div class="container contact-grid">
+          <div class="contact-left">
+            <h2 class="contact-title" id="contact-heading">
+              Let&rsquo;s Work<br />Together <span class="title-spark" aria-hidden="true">✦</span>
+            </h2>
+            <p class="contact-sub" id="contact-subtitle">
+              Open to internships &amp; full-time roles. Let&rsquo;s build something impactful together.
+            </p>
+          </div>
+
+          <div class="contact-rows" id="contact-links"></div>
+
+          <div class="contact-poster-card" aria-hidden="true">
+            <div class="poster-mini-text">
+              <span>WE</span>
+              <span>BUILD</span>
+              <span class="mini-red">RELIABLE</span>
+              <span>SYSTEMS</span>
+            </div>
           </div>
         </div>
       </section>
@@ -319,7 +385,7 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p id="footer-copy">© 2026 Siddaray Bhajabalakar</p>
+        <p id="footer-copy">© 2027 Siddaray Bhajabalakar</p>
         <p class="footer-note" id="footer-note"></p>
       </div>
     </footer>
