@@ -56,6 +56,49 @@
       '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>',
   };
 
+  var SKILL_ICONS = {
+    code: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>',
+    terminal: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>',
+    globe: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>',
+    layers: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>',
+    atom: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="2.2" fill="currentColor"></circle><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(30 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-30 12 12)"></ellipse></svg>',
+    zap: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>',
+    chart: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>',
+    server: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="8" rx="2"></rect><rect x="2" y="13" width="20" height="8" rx="2"></rect><line x1="6" y1="7" x2="6.01" y2="7"></line><line x1="6" y1="17" x2="6.01" y2="17"></line></svg>',
+    shield: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>',
+    cpu: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"></path></svg>',
+    brain: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3a3.5 3.5 0 0 0-3 5.2A3.5 3.5 0 0 0 5 14a3.5 3.5 0 0 0 3.5 4.8A3 3 0 0 0 12 20V3.5A2.5 2.5 0 0 0 9.5 3z"></path><path d="M14.5 3a3.5 3.5 0 0 1 3 5.2A3.5 3.5 0 0 1 19 14a3.5 3.5 0 0 1-3.5 4.8A3 3 0 0 1 12 20V3.5A2.5 2.5 0 0 1 14.5 3z"></path></svg>',
+    network: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><circle cx="5" cy="18" r="2.5"></circle><circle cx="19" cy="18" r="2.5"></circle><path d="M10.5 7L6.5 16M13.5 7l4 9M7.5 18h9"></path></svg>',
+    database: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>',
+    box: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>',
+    git: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M6 21V9a9 9 0 0 0 9 9"></path></svg>',
+    file: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>',
+    sparkles: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"></path></svg>',
+  };
+
+  function getSkillIcon(name, category) {
+    var key = String(name).toLowerCase();
+    if (key.indexOf("react") !== -1) return SKILL_ICONS.atom;
+    if (key.indexOf("vite") !== -1 || key.indexOf("fastapi") !== -1 || key.indexOf("uvicorn") !== -1) return SKILL_ICONS.zap;
+    if (key.indexOf("chart") !== -1) return SKILL_ICONS.chart;
+    if (key.indexOf("shell") !== -1 || key.indexOf("powershell") !== -1) return SKILL_ICONS.terminal;
+    if (key.indexOf("html") !== -1 || key.indexOf("css") !== -1 || key.indexOf("router") !== -1) return SKILL_ICONS.globe;
+    if (key.indexOf("jwt") !== -1 || key.indexOf("rbac") !== -1 || key.indexOf("zod") !== -1) return SKILL_ICONS.shield;
+    if (key.indexOf("node") !== -1 || key.indexOf("express") !== -1 || key.indexOf("flask") !== -1 || key.indexOf("nginx") !== -1 || key.indexOf("rest") !== -1) return SKILL_ICONS.server;
+    if (key.indexOf("networkx") !== -1) return SKILL_ICONS.network;
+    if (key.indexOf("llm") !== -1 || key.indexOf("transformer") !== -1 || key.indexOf("motion") !== -1) return SKILL_ICONS.sparkles;
+    if (key.indexOf("torch") !== -1 || key.indexOf("scikit") !== -1 || key.indexOf("spacy") !== -1 || key.indexOf("nltk") !== -1 || key.indexOf("vader") !== -1) return SKILL_ICONS.brain;
+    if (key.indexOf("sql") !== -1 || key.indexOf("prisma") !== -1) return SKILL_ICONS.database;
+    if (key.indexOf("docker") !== -1) return SKILL_ICONS.box;
+    if (key.indexOf("git") !== -1) return SKILL_ICONS.git;
+    if (key.indexOf("pdf") !== -1) return SKILL_ICONS.file;
+    if (key.indexOf("python") !== -1 || key.indexOf("typescript") !== -1 || key.indexOf("javascript") !== -1) return SKILL_ICONS.code;
+    if (category === "ML, NLP & Data") return SKILL_ICONS.cpu;
+    if (category === "Frontend") return SKILL_ICONS.layers;
+    if (category === "Databases & ORM") return SKILL_ICONS.database;
+    return SKILL_ICONS.code;
+  }
+
   function el(tag, className, text) {
     var node = document.createElement(tag);
     if (className) node.className = className;
@@ -163,9 +206,8 @@
     if (statCerts) statCerts.textContent = pad2(certCount);
     if (statSkills) statSkills.textContent = skillCount + "+";
 
-    /* Portrait Image */
-    if (heroMedia && avatarFallback) {
-      avatarFallback.textContent = p.monogram || "SB";
+    /* Portrait Image ONLY (no SB box) */
+    if (heroMedia) {
       var oldImg = heroMedia.querySelector(".avatar-photo");
       if (oldImg) oldImg.remove();
       var photoSrc = safeUrl(p.photo);
@@ -177,14 +219,7 @@
         img.width = 440;
         img.height = 550;
         img.decoding = "async";
-        img.onerror = function () {
-          img.remove();
-          avatarFallback.hidden = false;
-        };
-        avatarFallback.hidden = true;
         heroMedia.appendChild(img);
-      } else {
-        avatarFallback.hidden = false;
       }
     }
 
@@ -502,18 +537,36 @@
     var frag = document.createDocumentFragment();
     data.skills.forEach(function (group) {
       (group.items || []).forEach(function (item) {
-        var pill = el("button", "skill-pill", item);
-        pill.type = "button";
-        pill.dataset.cat = group.category;
-        pill.setAttribute("aria-pressed", "false");
-        pill.addEventListener("click", function () {
-          applyHighlight(item, pill);
+        var tile = el("button", "skill-tile");
+        tile.type = "button";
+        tile.dataset.cat = group.category;
+        tile.setAttribute("aria-pressed", "false");
+        tile.title = "Highlight projects using " + item;
+
+        var iconBox = el("span", "skill-icon-box");
+        iconBox.innerHTML = getSkillIcon(item, group.category);
+        tile.appendChild(iconBox);
+        tile.appendChild(el("span", "skill-name", item));
+        tile.appendChild(el("span", "skill-cat-label", group.category.split(" ")[0]));
+
+        tile.addEventListener("click", function () {
+          applyHighlight(item, tile);
         });
-        frag.appendChild(pill);
-        pills.push(pill);
+        frag.appendChild(tile);
+        pills.push(tile);
       });
     });
     grid.appendChild(frag);
+  }
+
+  function renderAbout() {
+    var container = document.getElementById("about-copy");
+    if (!container) return;
+    container.innerHTML = "";
+    if (!Array.isArray(data.about)) return;
+    data.about.forEach(function (paragraph) {
+      container.appendChild(el("p", "", paragraph));
+    });
   }
 
   /* --------------------------------------------------------------------------
@@ -648,6 +701,7 @@
     renderProfile();
     renderProjects();
     renderEducationAndCerts();
+    renderAbout();
     renderSkills();
     renderContact();
     renderFooter();
@@ -712,6 +766,7 @@
   renderProfile();
   renderProjects();
   renderEducationAndCerts();
+  renderAbout();
   renderSkills();
   renderContact();
   renderFooter();
