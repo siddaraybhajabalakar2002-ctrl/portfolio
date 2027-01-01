@@ -540,7 +540,26 @@ a {
   height: 100%;
   object-fit: cover;
   object-position: center top;
-  filter: contrast(1.06) saturate(0.95);
+  filter: contrast(1.04);
+}
+
+.hero-portrait-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, var(--bg) 3%, rgba(8, 8, 8, 0.55) 22%, transparent 45%),
+    linear-gradient(to right, var(--bg) 0%, transparent 16%, transparent 84%, var(--bg) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+[data-theme="light"] .hero-portrait-wrap::after {
+  background: linear-gradient(to top, var(--bg) 3%, rgba(244, 242, 238, 0.45) 20%, transparent 42%);
+}
+
+[data-theme="light"] .avatar-photo {
+  border: 1px solid var(--border);
 }
 
 /* Right Column: Callout & Stats */
