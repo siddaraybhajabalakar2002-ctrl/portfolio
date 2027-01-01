@@ -1,50 +1,40 @@
 # Portfolio Website — Siddaray Bhajabalakar
 
-A high-impact, dark-first developer portfolio built with plain HTML, CSS, and JavaScript — **no build step required**.
+A bold **black & crimson editorial poster** developer portfolio built with plain HTML, CSS, and JavaScript — **no build step required**.
+
+Live site: **https://siddaraybhajabalakar2002-ctrl.github.io/portfolio/**
 
 ## Features
 
-- **Dark mode by default** (deep navy/black with neon cyan & violet accents) and a persistent **light mode toggle**
-- **Interactive 3D Hero** via lazy-loaded **Three.js** (reacts to mouse/touch), with a lightweight pure-CSS grid & glow fallback on phones, low-power devices, data-saver mode, and `prefers-reduced-motion`
-- **Terminal typing animation** introducing the developer (static under `prefers-reduced-motion`)
-- **Glassmorphism project cards** with 16:9 previews (screenshot or short looping video), 3D tilt on hover (desktop fine-pointer), and glowing cyan→violet borders
-- **Interactive tech icon skills grid** with category filters and click-to-highlight related projects
-- **Smooth scroll-triggered animations & animated timeline** via lazy-loaded **GSAP + ScrollTrigger**
-- **Typography**: `JetBrains Mono` for headings/code accents and `Inter` for body text, loaded non-blocking with clean system fallbacks
+- **Editorial Poster Hero**: Massive crimson **`PORTFOLIO`** display typography (`Anton`), script *"Hello, I'm"* (`Caveat`), transparent studio portrait cutout, clear resume & project buttons, and dynamic stats (`Projects`, `Certificates`, `Skills`)
+- **Dark-first with Light Mode Toggle**: Deep obsidian black & crimson default with a crisp off-white paper light mode
+- **Numbered Selected Projects (`01–04`)**: Large 16:9 project previews, summaries, tech tags, and GitHub links
+- **Interactive Tech-Icon Skills Grid**: Domain filter pills and click-to-highlight related projects
+- **Separate `About Me` Band**: Clean bio paragraphs and quick-facts strip (`Degree`, `Location`, `Focus`, `Status`)
+- **3-Column Editorial Band**: **Education** timeline with highlights, **Work Process** (`01 Discover` → `05 Deliver`), and a crimson statement card
+- **Verified Certifications**: Dedicated showcase with cropped certificate previews and verify/issuer links
+- **Fast & Accessible**: Mobile-first responsive layout, semantic HTML, lazy-loaded images, reduced-motion support, and updated social share preview banner (`assets/og-image.png`)
 
-## Easy Editing
+## Private Local-Only Editing
 
-### Option 1: Built-in Visual Editor (private, local only)
-The **pencil (Edit) icon** only appears when you open this site **on your own computer** (`http://127.0.0.1:8000`, `localhost`, or `file://`). It is **automatically hidden and removed for all public visitors**, and `editor.js` / `editor.css` are listed in `.gitignore` so they are never published to GitHub Pages.
+The Edit option (`/#edit` or pencil icon) only appears on your own computer (`http://127.0.0.1:8000`) and is completely hidden & removed on the public site. All local helper files (`editor.js`, `editor.css`, `local-server.py`, `start-portfolio.bat`) are excluded via `.gitignore`.
 
-- **Upload your photo**: auto-crops & compresses to a crisp square headshot and saves right away
-- **Fix any text or mistakes**: edit Profile, Projects (including uploading screenshots), Skills, Timeline, and Terminal lines
-- **Auto-Save (`Save Changes`)**: run `start-portfolio.bat` (or `python local-server.py`) and saving writes directly to `data.js` — no downloading or copy-paste needed
-- **1-Click `Publish to GitHub`**: commits and pushes your changes (respecting `.gitignore` so all editor/local helper files stay private on your PC). GitHub Pages automatically updates your live site & LinkedIn link in ~30–60 seconds!
-
-The editor files (`editor.css` and `editor.js`) are lazy-loaded only when you click **Edit**, so initial page speed is unaffected.
-
-### Option 2: Edit `data.js` directly
-
-Open **`data.js`** to update all content in one place:
-- **Terminal intro lines**: edit `terminal`
-- **Email**: set `links.email` (e.g., `"you@example.com"`)
-- **Profile photo**: save your headshot as `assets/photo.jpg` and set `profile.photo: "assets/photo.jpg"`
-- **Resume PDF**: save a redacted copy (without phone number or home address) as `assets/resume.pdf` and set `profile.resumeUrl: "assets/resume.pdf"`
-- **Project screenshots / demo videos**: replace the SVGs in `assets/projects/` or set `image` / `video` (`.mp4`/`.webm`) on any project in `data.js`
-- **Live project links**: add `liveUrl` on any project card
-- **Experience / education / certifications**: uncomment and duplicate the template block inside `timeline`
-- **Site URL**: update `profile.siteUrl` and the canonical / Open Graph URLs in `index.html` if you deploy to a different URL
+- Double-click `start-portfolio.bat` to launch auto-save & open `http://127.0.0.1:8000/#edit`
+- **Save Changes** writes directly to `data.js`
+- **Publish to GitHub** commits and pushes automatically — GitHub Pages updates the live site and LinkedIn link in ~30–60 seconds
 
 ## Project Files
 
-- `index.html` — semantic HTML, SEO tags, Open Graph metadata, async fonts, dark-default theme initializer
-- `styles.css` — neon developer theme, glassmorphism, 3D tilt variables, light toggle, responsive layout, reduced motion
-- `data.js` — single source of truth for all site content
-- `script.js` — DOM rendering, terminal typing, tilt handler, interactive skills, lazy Three.js & GSAP loaders
-- `assets/projects/*.svg` — crisp lightweight 16:9 project dashboard mockups
-- `assets/favicon.svg` — neon cyan/violet monogram icon
-- `assets/og-image.png` — 1200×630 social share preview image
+- `index.html` — semantic HTML, SEO tags, Open Graph metadata, async Google Fonts (`Anton`, `Caveat`, `Inter`)
+- `styles.css` — obsidian/crimson editorial design system, light mode toggle, responsive layout
+- `data.js` — single source of truth for profile, projects, skills, education, certificates, and links
+- `script.js` — dynamic DOM rendering, interactive skill filtering, theme toggle, local-only editor hook
+- `assets/photo-cutout.webp` — transparent studio cutout hero portrait
+- `assets/photo.jpg` — full dark studio portrait
+- `assets/og-image.png` — 1200×630 LinkedIn / social share preview banner
+- `assets/certificates/` — cropped verified certificate images
+- `assets/projects/*.svg` — lightweight 16:9 project previews
+- `assets/favicon.svg` — black & crimson `SB` monogram icon
 
 ## Privacy Note
 
